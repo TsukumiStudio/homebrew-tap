@@ -1,6 +1,6 @@
 cask "morndeck" do
-  version "0.5.38"
-  sha256 "2ef884974207b75717e1b611b657f4745940ff29f2d5a2f3789510ed856190ac"
+  version "0.5.39"
+  sha256 "e02d59308828159e1e0de6508b9496d0eaec4114fd2149e454138c7d0241c203"
 
   url "https://github.com/TsukumiStudio/MornDeck/releases/download/v#{version}/MornDeck.app.zip"
   name "MornDeck"
